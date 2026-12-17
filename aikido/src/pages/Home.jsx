@@ -93,7 +93,7 @@ export default function Home() {
                     Mardi
                   </td>
                   <td className="py-3 text-right tabular-nums">
-                    19h45 — 21h15 — Cours adultes
+                    20h15 — 21h30 — Cours adultes
                   </td>
                 </tr>
 
