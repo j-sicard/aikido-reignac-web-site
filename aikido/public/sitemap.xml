@@ -1,23 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://d1ges4chvr5pnl.cloudfront.net/</loc>
+    <loc>https://reignac-aikido.fr/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://d1ges4chvr5pnl.cloudfront.net/esprit</loc>
+    <loc>https://reignac-aikido.fr/esprit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://d1ges4chvr5pnl.cloudfront.net/pratique</loc>
+    <loc>https://reignac-aikido.fr/pratique</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://d1ges4chvr5pnl.cloudfront.net/contact</loc>
+    <loc>https://reignac-aikido.fr/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reignac-aikido.fr/mentions-legales</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://reignac-aikido.fr/politique-confidentialite</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>

@@ -1,8 +1,15 @@
 import React from "react";
+import SEO from "../components/SEO";
 
 export default function PolitiqueConfidentialite() {
   return (
-    <main className="grid grid-cols-1 lg:grid-cols-12 gap-y-16 lg:gap-12 mt-12 pb-24">
+    <>
+      <SEO
+        title="Politique de Confidentialité"
+        description="Politique de confidentialité du club d'Aïkido Arts Martiaux Reignacais : données collectées via le formulaire de contact, analytics, cookies et vos droits RGPD."
+        canonical="/politique-confidentialite"
+      />
+      <main className="grid grid-cols-1 lg:grid-cols-12 gap-y-16 lg:gap-12 mt-12 pb-24">
       <div className="col-span-1 lg:col-span-12 relative mb-4">
         <h2 className="text-4xl md:text-5xl font-serif font-bold tracking-widest text-center mb-12 relative inline-block left-1/2 -translate-x-1/2">
           POLITIQUE DE CONFIDENTIALITÉ
@@ -15,9 +22,9 @@ export default function PolitiqueConfidentialite() {
 
         <section>
           <h3 className="font-serif font-bold text-xl tracking-widest mb-3 text-ink">RESPONSABLE DU TRAITEMENT</h3>
-          <p>Julien Sicard — Saint-Ciers-sur-Gironde, France</p>
-          <p>Email : <a href="mailto:srdjulien@gmail.com" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">srdjulien@gmail.com</a></p>
-          <p>LinkedIn : <a href="https://www.linkedin.com/in/srdjulien" target="_blank" rel="noopener noreferrer" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">linkedin.com/in/srdjulien</a></p>
+          <p>Arts Martiaux Reignacais — Association loi 1901, 24 Rue de la République, 33860 Reignac</p>
+          <p>Email : <a href="mailto:aikidoreignac@gmail.com" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">aikidoreignac@gmail.com</a></p>
+          <p>Téléphone : 06 75 63 90 81</p>
         </section>
 
         <section>
@@ -28,7 +35,7 @@ export default function PolitiqueConfidentialite() {
             <li className="flex items-center gap-3"><span className="text-hanko">●</span> Adresse e-mail</li>
             <li className="flex items-center gap-3"><span className="text-hanko">●</span> Message</li>
           </ul>
-          <p className="mt-3">Aucune autre donnée personnelle n'est collectée automatiquement (pas de tracking, pas d'analytics).</p>
+          <p className="mt-3">Ce site charge également Google Tag Manager (mesure d'audience) et intègre une carte Google Maps sur la page Contact ; ces services tiers peuvent collecter des données de navigation et déposer des cookies.</p>
         </section>
 
         <section>
@@ -57,17 +64,19 @@ export default function PolitiqueConfidentialite() {
 
         <section>
           <h3 className="font-serif font-bold text-xl tracking-widest mb-3 text-ink">COOKIES</h3>
-          <p>Ce site n'utilise aucun cookie de traçage, de publicité ou d'analyse. Aucune donnée de navigation n'est collectée à votre insu.</p>
+          <p>Ce site n'utilise aucun cookie de publicité. En revanche, Google Tag Manager (mesure d'audience) et la carte Google Maps intégrée à la page Contact peuvent déposer des cookies lors de votre navigation.</p>
         </section>
 
         <section>
           <h3 className="font-serif font-bold text-xl tracking-widest mb-3 text-ink">TRANSMISSION DES DONNÉES</h3>
           <p>Les messages envoyés via le formulaire de contact sont transmis par le service tiers <a href="https://formspree.io" target="_blank" rel="noopener noreferrer" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">Formspree</a>. Vos données ne sont pas revendues ni partagées avec des tiers à des fins commerciales.</p>
+          <p className="mt-3">Le site est hébergé par Amazon Web Services (services S3 et CloudFront) ; les données peuvent donc transiter par des serveurs situés hors de l'Union européenne, notamment aux États-Unis.</p>
         </section>
 
         <p className="text-sm text-ink/50 pt-4 border-t border-ink/10">Dernière mise à jour : mars 2026</p>
 
       </div>
     </main>
+    </>
   );
 }

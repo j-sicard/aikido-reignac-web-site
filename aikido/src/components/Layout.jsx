@@ -122,10 +122,7 @@ export default function Layout({ children }) {
         <div className="w-16 h-[1px] bg-ink/20 mx-auto mb-8" />
 
         {/* Réseaux sociaux */}
-        <div className="flex items-center justify-center gap-8 mb-8">
-          <a href="https://www.linkedin.com/in/srdjulien" target="_blank" rel="noopener noreferrer" className="text-ink/40 hover:text-hanko transition-colors duration-300 p-2">
-            <Linkedin size={20} />
-          </a>
+        <div className="flex items-center justify-center gap-8 mb-8">         
           <a href="https://www.facebook.com/artsmartiauxreignacais/?locale=fr_FR" target="_blank" rel="noopener noreferrer" className="text-ink/40 hover:text-hanko transition-colors duration-300 p-2">
             <Facebook size={20} />
           </a>
