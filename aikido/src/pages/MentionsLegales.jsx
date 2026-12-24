@@ -1,8 +1,15 @@
 import React from "react";
+import SEO from "../components/SEO";
 
 export default function MentionsLegales() {
   return (
-    <main className="grid grid-cols-1 lg:grid-cols-12 gap-y-16 lg:gap-12 mt-12 pb-24">
+    <>
+      <SEO
+        title="Mentions Légales"
+        description="Mentions légales du site du club d'Aïkido Arts Martiaux Reignacais : éditeur, directeur de la publication, hébergement et propriété intellectuelle."
+        canonical="/mentions-legales"
+      />
+      <main className="grid grid-cols-1 lg:grid-cols-12 gap-y-16 lg:gap-12 mt-12 pb-24">
       <div className="col-span-1 lg:col-span-12 relative mb-4">
         <h2 className="text-4xl md:text-5xl font-serif font-bold tracking-widest text-center mb-12 relative inline-block left-1/2 -translate-x-1/2">
           MENTIONS LÉGALES
@@ -15,16 +22,13 @@ export default function MentionsLegales() {
 
         <section>
           <h3 className="font-serif font-bold text-xl tracking-widest mb-3 text-ink">ÉDITEUR DU SITE</h3>
-          <p>Nom : Julien Sicard</p>
-          <p>Statut : Particulier</p>
-          <p>Adresse : Saint-Ciers-sur-Gironde, France</p>
-          <p>Email : <a href="mailto:srdjulien@gmail.com" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">srdjulien@gmail.com</a></p>
-          <p>LinkedIn : <a href="https://www.linkedin.com/in/srdjulien" target="_blank" rel="noopener noreferrer" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">linkedin.com/in/srdjulien</a></p>
-        </section>
-
-        <section>
-          <h3 className="font-serif font-bold text-xl tracking-widest mb-3 text-ink">ACTIVITÉ</h3>
-          <p>Ce site est un site vitrine personnel ayant pour objectif de présenter le club d'Aïkido Arts Martiaux Reignacais ainsi que des projets de développement web.</p>
+          <p>Nom : Arts Martiaux Reignacais</p>
+          <p>Statut : Association loi 1901</p>
+          <p>RNA : W331001527</p>
+          <p>Adresse : 24 Rue de la République, 33860 Reignac</p>
+          <p>Email : <a href="mailto:aikidoreignac@gmail.com" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">aikidoreignac@gmail.com</a></p>
+          <p>Téléphone : 06 75 63 90 81</p>
+          <p>Directeur de la publication : [NOM ET PRÉNOM]</p>
         </section>
 
         <section>
@@ -37,8 +41,8 @@ export default function MentionsLegales() {
 
         <section>
           <h3 className="font-serif font-bold text-xl tracking-widest mb-3 text-ink">PROPRIÉTÉ INTELLECTUELLE</h3>
-          <p>Tout le contenu créé pour ce site (textes, code, logos, mise en page) appartient à Julien Sicard. Toute reproduction ou utilisation sans autorisation préalable est interdite.</p>
-          <p className="mt-3">La photographie de Morihei Ueshiba (O-Sensei) utilisée sur ce site provient d'un post Reddit et appartient à son auteur original. Elle est utilisée uniquement à titre illustratif et sans but commercial. Si vous êtes l'auteur de cette image et souhaitez qu'elle soit retirée, veuillez contacter : <a href="mailto:srdjulien@gmail.com" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">srdjulien@gmail.com</a>.</p>
+          <p>Les textes et logos de l'association Arts Martiaux Reignacais, ainsi que la mise en page de ce site, sont protégés. Toute reproduction ou utilisation sans autorisation préalable est interdite.</p>
+          <p className="mt-3">La photographie de Morihei Ueshiba (O-Sensei) utilisée sur ce site provient d'un post Reddit et appartient à son auteur original. Elle est utilisée uniquement à titre illustratif et sans but commercial. Si vous êtes l'auteur de cette image et souhaitez qu'elle soit retirée, veuillez contacter : <a href="mailto:aikidoreignac@gmail.com" className="border-b border-ink/30 hover:border-hanko hover:text-hanko transition-colors">aikidoreignac@gmail.com</a>.</p>
         </section>
 
         <section>
@@ -53,5 +57,6 @@ export default function MentionsLegales() {
 
       </div>
     </main>
+    </>
   );
 }

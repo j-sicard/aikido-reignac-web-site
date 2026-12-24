@@ -31,8 +31,8 @@ describe("MentionsLegales", () => {
 
   it("affiche les informations de l'éditeur", () => {
     renderWithRouter(<MentionsLegales />);
-    expect(screen.getByText("Nom : Julien Sicard")).toBeInTheDocument();
-    expect(screen.getByText(/Saint-Ciers-sur-Gironde/i)).toBeInTheDocument();
+    expect(screen.getByText("Nom : Arts Martiaux Reignacais")).toBeInTheDocument();
+    expect(screen.getByText(/W331001527/)).toBeInTheDocument();
   });
 
   it("affiche la section hébergement", () => {
@@ -51,7 +51,7 @@ describe("PolitiqueConfidentialite", () => {
   it("affiche la section cookies", () => {
     renderWithRouter(<PolitiqueConfidentialite />);
     expect(screen.getByText("COOKIES")).toBeInTheDocument();
-    expect(screen.getByText(/n'utilise aucun cookie/i)).toBeInTheDocument();
+    expect(screen.getByText(/n'utilise aucun cookie de publicité/i)).toBeInTheDocument();
   });
 
   it("affiche les droits RGPD", () => {

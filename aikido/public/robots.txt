@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /mentions-legales
-Disallow: /politique-confidentialite
 
-Sitemap: https://d1ges4chvr5pnl.cloudfront.net/sitemap.xml
+Sitemap: https://reignac-aikido.fr/sitemap.xml

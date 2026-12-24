@@ -3,7 +3,7 @@ import { useEffect } from "react";
 export default function SEO({ title, description, canonical }) {
   const siteName = "Aïkido Arts Martiaux Reignacais";
   const fullTitle = title ? `${title} — ${siteName}` : siteName;
-  const baseUrl = "https://d1ges4chvr5pnl.cloudfront.net";
+  const baseUrl = "https://reignac-aikido.fr";
 
   useEffect(() => {
     document.title = fullTitle;

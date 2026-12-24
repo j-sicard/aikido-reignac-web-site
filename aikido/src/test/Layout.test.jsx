@@ -31,7 +31,6 @@ describe("Layout", () => {
     renderWithRouter(<Layout><div /></Layout>);
     const links = screen.getAllByRole("link");
     const hrefs = links.map(l => l.getAttribute("href"));
-    expect(hrefs).toContain("https://www.linkedin.com/in/srdjulien");
     expect(hrefs.some(h => h?.includes("facebook.com"))).toBe(true);
     expect(hrefs.some(h => h?.includes("instagram.com"))).toBe(true);
   });
